@@ -1,0 +1,24 @@
+{
+"fullstack":{
+    "color":"#000553"
+},
+"frontend":{
+  "color":"#D732A8"
+},
+"backend":{
+  "color":"#000553"
+},
+"ui/ux":{
+  "color":"#9A0000"
+},
+"devops":{
+"color":"#D732A8"
+},
+"digital":{
+  "color":"#20A500"
+},
+"data":{
+  "color":"#9A0000"
+}
+  }
+  

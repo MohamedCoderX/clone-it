@@ -1,0 +1,291 @@
+{
+    "fullstack":[
+    {
+      "label": "UIUX",
+      "Name":"Full Stack Development",
+      "color":"#000553",
+      "description": "Master UX research, UI design, and prototyping to create seamless digital experiences. Finish with a portfolio that showcases your skills.",
+      "icon": { "lib": "fa", "name": "FaPencilAlt", "color": "#000553" }
+    },
+    {
+      "label": "HTML",
+      "color":"#000553",
+      "description": "Master HTML building blocks—tags, forms, multimedia—to set the foundation for all future web development.",
+      "icon": { "lib": "fa", "name": "FaHtml5", "color": "#000553" }
+    },
+    {
+      "label": "CSS",
+      "color":"#000553",
+      "description": "Bring your web pages to life with modern layouts, typography, and responsive design, ensuring a polished look on any screen.",
+      "icon": { "lib": "fa", "name": "FaCss3Alt", "color": "#000553"}
+    },
+    {
+      "label": "Bootstrap",
+      "color":"#000553",
+      "description": "Speed up front-end development with Bootstrap's layouts and components. The module ends with a project to assess your skills.",
+      "icon": { "lib": "bs", "name": "BsBootstrap", "color": "#000553" }
+    },
+    {
+      "label": "JavaScript",
+      "color":"#000553",
+      "description": "Master JavaScript programming, DOM manipulation, and asynchronous operations to make your websites truly interactive.",
+      "icon": { "lib": "si", "name": "SiJavascript", "color": "#000553" }
+    },
+    {
+      "label": "React JS",
+      "color":"#000553",
+      "description": "Build powerful, component-based applications with React and Redux. Your second project will be creating a real-world React app.",
+      "icon": { "lib": "si", "name": "SiReact", "color": "#000553" }
+    }
+],
+    "frontend": [    
+          {
+            "label": "UIUX",
+            "color": "#EA60D5",
+            "description": "Master UX research, UI design, and prototyping to create seamless digital experiences. Finish with a professional portfolio that showcases your skills.",
+            "icon": { "lib": "lucide", "name": "PenTool", "color": "#EA60D5" }
+          },
+          {
+            "label": "HTML",
+            "color": "#EA60D5",
+            "description": "Master HTML building blocks—tags, forms, multimedia—to set the foundation for all future web development.",
+            "icon": { "lib": "lucide", "name": "Code", "color": "#EA60D5" }
+          },
+          {
+            "label": "CSS",
+            "color": "#EA60D5",
+            "description": "Bring your web pages to life with modern layouts, typography, and responsive design, ensuring a polished look on any screen.",
+            "icon": { "lib": "lucide", "name": "Brush", "color": "#EA60D5" }
+          },
+          {
+            "label": "Bootstrap",
+            "color": "#EA60D5",
+            "description": "Speed up front-end development with Bootstrap's layouts and components. The module ends with a project to assess your skills.",
+            "icon": { "lib": "lucide", "name": "SquareCode", "color": "#EA60D5" }
+          },
+          {
+            "label": "JavaScript",
+            "color": "#EA60D5",
+            "description": "Master JavaScript programming, DOM manipulation, and asynchronous operations to make your websites truly dynamic and interactive.",
+            "icon": { "lib": "lucide", "name": "CodeXml", "color": "#EA60D5" }
+          },
+          {
+            "label": "React JS",
+            "color": "#EA60D5",
+            "description": "Build powerful, component-based applications with React and Redux. Your second project will be creating a real-world React app.",
+            "icon": { "lib": "lucide", "name": "Atom", "color": "#EA60D5" }
+          }
+        ],
+      "backend":[
+        {
+            "label": "Programming Fundamentals",
+            "color": "#000553",
+            "description": "Master core concepts: variables, loops, functions, OOP in Python or Java.",
+            "icon": { "lib": "lucide", "name": "FunctionSquare", "color": "#000553" }
+          },
+          {
+            "label": "Node.js & Express",
+            "color": "#000553",
+            "description": "Build scalable server apps, middleware, routing, error handling, and REST APIs.",
+            "icon": { "lib": "lucide", "name": "Server", "color": "#000553" }
+          },
+          {
+            "label": "Python (Django/Flask)",
+            "color": "#000553",
+            "description": "Develop secure web apps with ORM, templating, and API endpoints (optional track).",
+            "icon": { "lib": "lucide", "name": "Code2", "color": "#000553" }
+          },
+          {
+            "label": "Java with Spring Boot",
+            "color": "#000553",
+            "description": "Enterprise-grade backend development: dependency injection, REST controllers, JPA.",
+            "icon": { "lib": "lucide", "name": "Coffee", "color": "#000553" }
+          },
+          {
+            "label": "Databases – SQL & NoSQL",
+            "color": "#000553",
+            "description": "Design schemas, write complex queries (PostgreSQL, MySQL), and work with MongoDB.",
+            "icon": { "lib": "lucide", "name": "Database", "color": "#000553" }
+          },
+          {
+            "label": "RESTful & GraphQL APIs",
+            "color": "#000553",
+            "description": "Design, document (Swagger), test, and version production-ready APIs.",
+            "icon": { "lib": "lucide", "name": "Waypoints", "color": "#000553" }
+          },
+          {
+            "label": "Authentication & Security",
+            "color": "#000553",
+            "description": "JWT, OAuth, password hashing, CORS, rate limiting, and secure headers.",
+            "icon": { "lib": "lucide", "name": "Lock", "color": "#000553" }
+          },
+          {
+            "label": "Cloud & Deployment",
+            "color": "#000553",
+            "description": "Deploy apps on AWS/Render/Heroku; use Docker basics; manage environment variables.",
+            "icon": { "lib": "lucide", "name": "Cloud", "color": "#000553" }
+          },
+          {
+            "label": "Capstone Project",
+            "color": "#000553",
+            "description": "Build a full backend system: e.g., E-commerce API, Task Manager with user roles, or Analytics Dashboard backend.",
+            "icon": { "lib": "lucide", "name": "GraduationCap", "color": "#000553" }
+          }
+      ],
+      "uidesign":[ {
+        "label": "Figma",
+        "color": "#9A0000",
+        "description": "A popular, cloud-based tool known for its real-time collaboration features. It's cross-platform and widely used by teams.",
+        "icon": { "lib": "lucide", "name": "Figma", "color": "#9A0000" }
+      },
+      {
+        "label": "Sketch",
+        "color": "#9A0000",
+        "description": "An industry-standard for macOS users. It's known for its powerful vector editing and extensive plugin ecosystem.",
+        "icon": { "lib": "lucide", "name": "Gem", "color": "#9A0000" }
+      },
+      {
+        "label": "Adobe XD",
+        "color": "#9A0000",
+        "description": "Part of the Adobe Creative Cloud, it's a versatile tool for creating prototypes and designs, and it integrates seamlessly with other Adobe products.",
+        "icon": { "lib": "lucide", "name": "Box", "color": "#9A0000" }
+      },
+      {
+        "label": "Canva",
+        "color": "#9A0000",
+        "description": "Use Canva to build quick, sketch-like wireframes that put user flow and content structure first—keeping design details for the next stage.",
+        "icon": { "lib": "lucide", "name": "Image", "color": "#9A0000" }
+      },
+      {
+        "label": "Uizard",
+        "color": "#9A0000",
+        "description": "An AI-powered design tool that can turn text prompts or hand-drawn sketches into editable wireframes and mockups.",
+        "icon": { "lib": "lucide", "name": "Wand2", "color": "#9A0000" }
+      },
+      {
+        "label": "Framer",
+        "color": "#9A0000",
+        "description": "Even in Framer, start with low-fidelity, sketch-style frames to lock down content structure and user flow—before diving into interactions, variants, or code.",
+        "icon": { "lib": "lucide", "name": "Framer", "color": "#9A0000" }
+      }],
+       
+
+     "devops":[ 
+        {
+        "label": "Linux & Shell Scripting",
+        "color": "#F57EFF",
+        "description": "Gain mastery over the foundation of DevOps: Linux OS. Learn file system navigation, user/group management, process control, and automation using Bash scripting.",
+        "icon": { "lib": "lucide", "name": "Terminal", "color": "#F57EFF" }
+      },
+      {
+        "label": "Version Control with Git",
+        "color": "#F57EFF",
+        "description": "Go beyond basic commits: implement branching strategies (GitFlow, Trunk-Based), resolve merge conflicts, enforce code reviews, and secure repositories.",
+        "icon": { "lib": "lucide", "name": "GitBranch", "color": "#F57EFF" }
+      },
+      {
+        "label": "CI/CD with Jenkins & GitHub Actions",
+        "color": "#F57EFF",
+        "description": "Design, build, and optimize end-to-end CI/CD pipelines. Automate code builds, unit testing, security scanning (SAST), artifact storage, and deployment triggers.",
+        "icon": { "lib": "lucide", "name": "Workflow", "color": "#F57EFF" }
+      },
+      {
+        "label": "Containerization – Docker",
+        "color": "#F57EFF",
+        "description": "Package applications and dependencies into lightweight, portable containers. Write efficient, secure Dockerfiles; manage multi-stage builds.",
+        "icon": { "lib": "lucide", "name": "Container", "color": "#F57EFF" }
+      },
+      {
+        "label": "Orchestration – Kubernetes",
+        "color": "#F57EFF",
+        "description": "Deploy and manage containerized apps at scale using Kubernetes. Work with Pods, Deployments, Services, ConfigMaps, Secrets, and Ingress.",
+        "icon": { "lib": "lucide", "name": "Ship", "color": "#F57EFF" }
+      },
+      {
+        "label": "Infrastructure as Code (IaC)",
+        "color": "#F57EFF",
+        "description": "Automate cloud and server provisioning using declarative code. With Terraform, define AWS resources (VPCs, EC2, RDS) as code and manage state safely.",
+        "icon": { "lib": "lucide", "name": "Blocks", "color": "#F57EFF" }
+      }
+       
+    ],
+    "digitalmarketing": [
+     
+       
+          {
+            "label": "SEO",
+            "color": "#20A500",
+            "description": "Learning how to improve a website's ranking in search engine results. This includes on-page, off-page, and technical SEO.",
+            "icon": { "lib": "lucide", "name": "Search", "color": "#20A500" }
+          },
+          {
+            "label": "Content Marketing",
+            "color": "#20A500",
+            "description": "Creating valuable and relevant content to attract and retain a target audience.",
+            "icon": { "lib": "lucide", "name": "FileText", "color": "#20A500" }
+          },
+          {
+            "label": "Social Media Marketing",
+            "color": "#20A500",
+            "description": "Using platforms like Facebook, Instagram, and LinkedIn to build brand awareness and drive engagement.",
+            "icon": { "lib": "lucide", "name": "Share2", "color": "#20A500" }
+          },
+          {
+            "label": "Pay-Per-Click (PPC)",
+            "color": "#20A500",
+            "description": "Managing paid ad campaigns on platforms like Google Ads and social media.",
+            "icon": { "lib": "lucide", "name": "MousePointerClick", "color": "#20A500" }
+          },
+          {
+            "label": "Email Marketing",
+            "color": "#20A500",
+            "description": "Building and managing email lists to nurture leads and communicate with customers.",
+            "icon": { "lib": "lucide", "name": "Mail", "color": "#20A500" }
+          },
+          {
+            "label": "Marketing Analytics",
+            "color": "#20A500",
+            "description": "Using tools like Google Analytics to track website traffic, measure campaign performance, and make data-driven decisions.",
+            "icon": { "lib": "lucide", "name": "BarChart3", "color": "#20A500" }
+          }
+        ],
+
+ "Data and AI": [
+          {
+            "label": "Cloud Computing",
+            "color": "#A31A19",
+            "description": "Learning to deploy and manage data and AI models on platforms like AWS, Google Cloud, or Microsoft Azure.",
+            "icon": { "lib": "lucide", "name": "CloudCog", "color": "#A31A19" }
+          },
+          {
+            "label": "Machine Learning",
+            "color": "#A31A19",
+            "description": "Covers fundamental concepts like supervised, unsupervised, and reinforcement learning, along with algorithms such linear and logistic regression and clustering.",
+            "icon": { "lib": "lucide", "name": "BrainCircuit", "color": "#A31A19" }
+          },
+          {
+            "label": "Computer Vision",
+            "color": "#A31A19",
+            "description": "Teaches machines how to see and interpret visual data, including topics like image classification and object detection.",
+            "icon": { "lib": "lucide", "name": "Eye", "color": "#A31A19" }
+          },
+          {
+            "label": "Generative AI",
+            "color": "#A31A19",
+            "description": "A cutting-edge field that covers models like Generative Adversarial Networks (GANs) and LLMs, used to create new text, images, and other media.",
+            "icon": { "lib": "lucide", "name": "Sparkles", "color": "#A31A19" }
+          },
+          {
+            "label": "Data Visualization",
+            "color": "#A31A19",
+            "description": "Learning to create charts, graphs, and dashboards using tools like Matplotlib, Seaborn, or Tableau to communicate findings effectively.",
+            "icon": { "lib": "lucide", "name": "PieChart", "color": "#A31A19" }
+          },
+          {
+            "label": "Data Wrangling",
+            "color": "#A31A19",
+            "description": "The process of cleaning, transforming, and preparing raw data for analysis, which is often the most time-consuming part of a data project.",
+            "icon": { "lib": "lucide", "name": "Filter", "color": "#A31A19" }
+          }
+        ]
+  }

@@ -1,0 +1,32 @@
+{
+  "fullstack":{
+    "features": [
+      {
+        "color": "#000553",
+        "text": "Total Duration - 6 Months"
+      },
+      {
+        "color": "#000553",
+        "text": "Delivery Format: Hybrid (Online + Offline)"
+      },
+      {
+        "color": "#000553",
+        "text": "Earn 5+ Recognized Certifications"
+      }
+    ],
+    "heading": "Certification in Full Stack Development With Internship",
+    "description": "Kickstart your full-stack development career with Skill Refill internship. Get practical MERN Stack and UI/UX training, real industry exposure, and hands-on skills for a winning career.",
+    "buttons": {
+      "applyNow": "Apply Now",
+      "downloadBrochure": "Download Brochure"
+    },
+    "image":""
+},
+
+"frontend":{
+
+}
+
+
+  }
+  

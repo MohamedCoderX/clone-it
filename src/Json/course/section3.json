@@ -1,0 +1,86 @@
+{
+    "fullstack": {
+      "title": "Why choose a career in Full Stack Development?",
+      "features": [
+        "Full Stack Development is a career in high demand, expected to grow significantly with the rising need for web and app solutions",
+        "Salaries range from ₹4 LPA to ₹25+ LPA",
+        "You can work across industries like IT, e-commerce, finance, and healthcare",
+        "The role helps you build both front-end and back-end technical skills, as well as UI/UX capabilities",
+        "Full Stack Development offers fast career growth with opportunities to lead engineering and product teams"
+      ],
+      "color": "#000553",
+      "img": "https://placehold.co/600x400/e0e7ff/312e81?text=FSD+Illustration"
+    },
+    "frontend": {
+      "title": "Why choose a career in Front End Development?",
+      "features": [
+        "Front End Development is in demand with growing job opportunities",
+        "Salaries range from ₹3 LPA to ₹20+ LPA",
+        "You build engaging and responsive user interfaces",
+        "Work with modern frameworks like React, Vue, and Angular",
+        "High demand in startups and product-based companies"
+      ],
+      "color": "#EA60D5",
+      "img": "https://placehold.co/600x400/1e293b/ffffff?text=Front+End"
+    },
+    "backend": {
+      "title": "Why choose a career in Backend Development?",
+      "features": [
+        "Every app needs a reliable backend — demand is consistently high",
+        "Salaries range from ₹4 LPA to ₹25+ LPA",
+        "Work in fintech, SaaS, e-commerce, healthcare, and more",
+        "Master in-demand stacks: Node.js, Python, Java, SQL/NoSQL",
+        "Focus on logic, architecture, security, and performance"
+      ],
+      "color": "#000553",
+      "img": "https://placehold.co/600x400/1f2937/9ca3af?text=Backend+Code"
+    },
+    "uiux": {
+      "title": "Why choose a career in UI/UX Design?",
+      "features": [
+        "High demand: Companies need skilled UI/UX designers to stay competitive",
+        "Salaries range from ₹4 LPA to ₹25+ LPA",
+        "Fulfilling work: You solve real-world problems and improve people's lives",
+        "Creativity and logic: The job blends artistic creativity with practical problem-solving",
+        "Diverse opportunities: A wide range of job roles and industries are available"
+      ],
+      "color": "#9A0000",
+      "img": "https://placehold.co/600x400/6d28d9/f5f3ff?text=UI%2FUX+Design"
+    },
+    "devops": {
+      "title": "Why choose a career in DevOps?",
+      "features": [
+        "DevOps is one of the fastest-growing and highest-paying tech roles globally",
+        "Salaries range from ₹5 LPA to ₹30+ LPA for skilled engineers",
+        "Every tech company — from startups to Fortune 500 — needs DevOps talent",
+        "Master tools like Git, Jenkins, Docker, Kubernetes, AWS, Terraform, Ansible",
+        "Bridge development and operations to solve speed, reliability, and scalability issues"
+      ],
+      "color": "#F57EFF",
+      "img": "https://placehold.co/600x400/4a044e/faf5ff?text=DevOps"
+    },
+    "digitalmarketing": {
+      "title": "Why choose a career in Digital Marketing?",
+      "features": [
+        "High Demand: Businesses constantly need skilled professionals to grow their online presence",
+        "Diverse Career Paths: Choose from SEO, content marketing, or social media",
+        "Creative & Analytical: Blend creativity with data-driven problem-solving",
+        "Competitive Salaries: High demand ensures excellent earning potential",
+        "Flexibility & Remote Work: Work from anywhere with better work-life balance"
+      ],
+      "color": "#20A500",
+      "img": "https://placehold.co/600x400/14532d/f0fdf4?text=Marketing"
+    },
+    "data-ai": {
+      "title": "Why choose a career in Data & AI?",
+      "features": [
+        "High Demand: Businesses need experts to make data-driven decisions",
+        "Excellent Earning Potential: Specialized skills lead to high salaries",
+        "Diverse Work: Solve real-world problems with AI and data analytics",
+        "Global Opportunities: Data & AI skills are needed worldwide",
+        "Cutting-edge field: Stay at the forefront of technology and innovation"
+      ],
+      "color": "#A31A19",
+      "img": "https://placehold.co/600x400/7f1d1d/fef2f2?text=Data+%26+AI"
+    }
+  }

@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Float up and down */
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Float left and right */
+@keyframes floatX {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(20px); }
+}
+
+/* Float diagonally */
+@keyframes floatXY {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(20px, -20px); }
+}
+
+.floatY {
+  animation: floatY 5s ease-in-out infinite;
+}
+
+.floatX {
+  animation: floatX 6s ease-in-out infinite;
+}
+
+.floatXY {
+  animation: floatXY 7s ease-in-out infinite;
+}
+/* Tailwind custom styles if needed */
+.sticky-container {
+  /* Stack panels vertically */
+  display: flex;
+  flex-direction: column;
+}
+
+.sticky-panel {
+  position: sticky;
+  top: 0;
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white; /* Optional */
+  z-index: 1; /* Ensure stacking order */
+  border-bottom: 1px solid #f0f0f0; /* Optional separator */
+}

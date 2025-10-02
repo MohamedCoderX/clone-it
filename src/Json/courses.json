@@ -1,0 +1,202 @@
+{
+    "intern": {
+        "title": "Course Catalog",
+        "subtitle": "Develop practical skills by working on real projects and achieve meaningful growth.",
+        "tabs": [
+            "FrontEnd Development",
+            "BackEnd Development",
+            "Full Stack Development",
+            "UI/UX",
+            "DevOps"
+        ],
+        "colors": {
+            "activeTabBg": "#0f172a",
+            "activeTabText": "#ffffff",
+            "inactiveTabBg": "#f3f4f6",
+            "inactiveTabText": "#4b5563",
+            "inactiveTabHoverBg": "#e5e7eb"
+        },
+        "courses": {
+            "FrontEnd Development": [
+                {
+                    "title": "HTML",
+                    "desc": "An HTML course teaches you the fundamental language for building web pages. You’ll learn to structure content using tags and elements, create text, links, images, and lists."
+                },
+                {
+                    "title": "CSS",
+                    "desc": "A CSS course teaches you how to style and design web pages. You’ll learn to control colors, fonts, layouts, and responsiveness to make websites visually appealing."
+                },
+                {
+                    "title": "JavaScript",
+                    "desc": "A JavaScript course teaches you to add interactivity and dynamic behavior to websites. You’ll learn to handle user events, manipulate the DOM, and work with APIs."
+                }
+            ],
+            "BackEnd Development": [
+                {
+                    "title": "Node.js",
+                    "desc": "Learn server-side programming with Node.js. Build scalable applications, handle requests, and connect with databases effectively."
+                },
+                {
+                    "title": "Express.js",
+                    "desc": "Master Express.js to create robust APIs, manage routes, and handle middleware in backend development projects."
+                },
+                {
+                    "title": "Databases",
+                    "desc": "Understand SQL & NoSQL databases. Learn how to store, retrieve, and manage data for backend systems."
+                }
+            ],
+            "Full Stack Development": [
+                {
+                    "title": "MERN Stack",
+                    "desc": "Master MongoDB, Express, React, and Node.js to become a full-stack developer capable of building end-to-end applications."
+                },
+                {
+                    "title": "API Development",
+                    "desc": "Learn to design and consume RESTful and GraphQL APIs for modern web applications."
+                }
+            ],
+            "UI/UX": [
+                {
+                    "title": "Figma",
+                    "desc": "Learn UI design principles and prototype applications with Figma."
+                },
+                {
+                    "title": "UX Research",
+                    "desc": "Understand user-centered design, usability testing, and creating intuitive interfaces."
+                }
+            ],
+            "DevOps": [
+                {
+                    "title": "Docker",
+                    "desc": "Containerize applications for easier deployment and scaling."
+                },
+                {
+                    "title": "CI/CD",
+                    "desc": "Automate testing and deployment pipelines using modern CI/CD tools."
+                }
+            ]
+        }
+    },
+    "online": {
+        "title": "Course Catalog",
+        "subtitle": "Develop practical skills by working on real projects and achieve meaningful growth.",
+        "tabs": [
+            "Data & AI",
+            "Digital Marketing",
+            "Web Development & UI/UX",
+            "DevOps infrastructure"
+        ],
+        "colors": {
+            "activeTabBg": "#34A853",
+            "activeTabText": "#ffffff",
+            "inactiveTabBg": "#f3f4f6",
+            "inactiveTabText": "#34A853",
+            "inactiveTabHoverBg": "#e5e7eb"
+        },
+        "courses": {
+            "Data & AI": [
+                {
+                    "title": "Data Science",
+                    "desc": "Master data science with our comprehensive course. You'll learn to clean, manipulate, and analyze large datasets using Python and its powerful libraries. The curriculum covers essential statistics, data modeling, and machine learning algorithms, with a focus on building predictive models. Through hands-on projects with real-world datasets, you'll be prepared for data-driven roles and equipped to solve complex business problems."
+                },
+                {
+                    "title": "Aritificial Intelligence",
+                    "desc": "Master the fundamentals of AI, including neural networks, computer vision, and NLP, with this comprehensive course. You'll gain hands-on experience using TensorFlow and PyTorch to build deep learning models and explore how AI is applied across various industries like healthcare, finance, marketing, and robotics. This program is ideal for anyone looking to transition into a career focused on intelligent systems and automation."
+                },
+                {
+                    "title": "Business Analytics",
+                    "desc": "Ready to leverage data for strategic growth? This professional certification course is for you. You'll gain expertise in data cleaning, maintenance, and interpretation. The curriculum focuses on essential skills like building business intelligence dashboards, effective reporting, and data visualization, empowering you to drive smarter, data-driven decisions within your organization."
+                }
+            ],
+            "Digital Marketing": [
+                {
+                    "title": "Digital Marketing with Artificial Intelligence",
+                    "desc": "Enter the next generation of marketing with this dynamic advanced certification course that covers foundational digital marketing techniques and advanced AI tools. You’ll master the use of content creation via ChatGPT, explore predictive analytics for campaign planning, automate all the SEO processes, streamline email marketing with AI, and more."
+                },
+                {
+                    "title": "Banking and Financial Services",
+                    "desc": "Build a stronger foundation in the BFSI domain with a course that offers major topics in fintech, Risk management, banking, loan and credit processing, and regulatory compliance. Understand via case studies that will reflect all the real-world financial operations."
+                }
+            ],
+            "Web Development & UI/UX": [
+                {
+                    "title": "MERN with UI/UX Development",
+                    "desc": "Attain expertise in holistic web development by acquiring proficiency in the MERN stack, which includes MongoDB, Express.js, React, and Node.js, while integrating UI/UX design principles. This specific course merges backend programming with frontend design aesthetics, utilizing Figma and Adobe XD."
+                }
+            ],
+            "DevOps infrastructure": [
+                {
+                    "title": "IMS with DevOps",
+                    "desc": "Merge DevOps practices with infrastructure management to automate deployments and optimize IT systems. Explore using Docker, Jenkins, Git, and Linux to simplify operations. This specific certification course is for system administrators and developers targeting cloud, infrastructure, and au tomation roles."
+                }
+            ]
+        }
+    },
+    "upskill": {
+        "title": "Course Catalog",
+        "subtitle": "Develop practical skills by working on real projects and achieve meaningful growth.",
+        "tabs": [
+            "Digital Marketing & Business",
+            "Data & AI",
+            "Web Development & Design",
+            "IT Infrastructure & DevOps"
+        ],
+        "colors": {
+            "activeTabBg": "#9A0000",
+            "activeTabText": "#ffffff",
+            "inactiveTabBg": "#f3f4f6",
+            "inactiveTabText": "#9A0000",
+            "inactiveTabHoverBg": "#e5e7eb"
+        },
+        "courses": {
+            "Digital Marketing & Business": [
+                {
+                    "title": "Data Science",
+                    "desc": "Master data science with our comprehensive course. You'll learn to clean, manipulate, and analyze large datasets using Python and its powerful libraries. The curriculum covers essential statistics, data modeling, and machine learning algorithms, with a focus on building predictive models. Through hands-on projects with real-world datasets, you'll be prepared for data-driven roles and equipped to solve complex business problems."
+                },
+                {
+                    "title": "Digital Marketing with AI",
+                    "desc": "Master the fundamentals of AI, including neural networks, computer vision, and NLP, with this comprehensive course. You'll gain hands-on experience using TensorFlow and PyTorch to build deep learning models and explore how AI is applied across various industries like healthcare, finance, marketing, and robotics. This program is ideal for anyone looking to transition into a career focused on intelligent systems and automation."
+                },
+                {
+                    "title": "Business Analytics",
+                    "desc": "Ready to leverage data for strategic growth? This professional certification course is for you. You'll gain expertise in data cleaning, maintenance, and interpretation. The curriculum focuses on essential skills like building business intelligence dashboards, effective reporting, and data visualization, empowering you to drive smarter, data-driven decisions within your organization."
+                }
+            ],
+            "Data & AI": [
+                {
+                    "title": "Data Engineering",
+                    "desc": "This Data Analytics course equips you with the skills to transform raw data into actionable insights. You'll learn to collect, clean, analyze, and visualize data using industry-standard tools such as Python (Pandas, NumPy), SQL, Excel, and visualization platforms like Tableau or Power BI."
+                },
+                {
+                    "title": "Business Analytics",
+                    "desc": "This Business Engineering course bridges the gap between business strategy and technical execution. You'll learn to design, optimize, and automate business processes using engineering principles, systems thinking, and digital tools. Topics include workflow modeling, ERP integration, data-driven process improvement, and aligning technology solutions with organizational goals."
+                }
+            ],
+            "Web Development & Design": [
+                {
+                    "title": "Front End Development",
+                    "desc": "This Frontend Development course teaches you to build responsive, interactive, and user-friendly web interfaces using modern HTML, CSS, and JavaScript. You'll master core concepts like DOM manipulation, responsive design, accessibility, and performance optimization, while working with essential tools and libraries such as ES6+, npm, and build frameworks."
+                },
+                {
+                    "title": "MERN Stack Development",
+                    "desc": "This MERN Stack Development course guides you through building full-stack JavaScript applications using MongoDB, Express, React, and Node.js. You'll learn to design RESTful APIs, manage databases with MongoDB, develop dynamic user interfaces with React, and connect frontend and backend seamlessly."
+                },
+                {
+                    "title": "UI/UX Design",
+                    "desc": "This UI/UX Design course teaches you to create intuitive, engaging, and human-centered digital experiences. You'll explore user research, wireframing, prototyping, usability testing, and visual design principles—using industry tools like Figma or Adobe XD. Learn how to translate user needs into effective interfaces, establish design systems, and collaborate with developers."
+                }
+            ],
+            "IT Infrastructure & DevOps": [
+                {
+                    "title": "Networking",
+                    "desc": "This Networking course provides a solid foundation in how modern computer networks operate. You'll explore core concepts including the OSI and TCP/IP models, IP addressing, subnetting, routing, switching, DNS, DHCP, and network security basics. Through hands-on labs and real-world scenarios, you'll learn to configure network devices, troubleshoot connectivity issues, and understand how data flows across local and global networks"
+                },
+                {
+                    "title": "Linux",
+                    "desc": "This Linux course equips you with the practical skills to navigate, manage, and automate tasks in a Linux environment—the backbone of modern servers and development workflows. You'll master the command line, file system navigation, user and permission management, shell scripting, package management, and system monitoring."
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,106 @@
+
+{
+    "inten":{
+"badge": "Why Choose Skill Refill?",
+    "title": "Hands-On Internship with <br /> Industry Projects",
+    "description": "The internship training program provides a comprehensive learning experience that integrates guided instruction from expert mentors with direct involvement in live projects. This three-month program is designed to help students acquire new skills and gain practical industry experience.",
+    "tagline": "Real Projects. Real Skill. Real Growth.",
+    "features": [
+      "Intensive Classroom Learning",
+      "Live Industry Projects",
+      "LMS for Progress Tracking",
+      "Internship at Skill Refill",
+      "Dedicated Placement Support",
+      "Coursera Certifications"
+    ],
+    "buttonText": "Download Brochure",
+  
+    "colors": {
+      "badgeText": "#6b21a8",
+      "badgeBg": "#ffffff",
+      "title": "#ffffff",
+      "desc": "#f3f4f6",
+      "tagline": "#ffffff",
+      "featureBg": "#000553",
+      "featureHoverBg": "#000000",
+      "featureIcon": "#9333ea",
+      "buttonBg": "#ffffff",
+      "buttonText": "#000000",
+      "buttonHoverBg": "#f3f4f6"
+    },
+  
+    "background": {
+      "image": "grid.png",
+      "gradient": "radial-gradient(200% 100% at 50% 0%, #ec4899 30%, #3e309c 80%)"
+    }
+    },
+    "upskill":{
+"badge": "Why Choose Skill Refill?",
+    "title": "Online Professional <br/> Certification Program",
+    "description": "Enhance your skills with Elevate program's 14 online courses, Our flexible video modules, masterclasses, and LMS access provide job-ready skills for students and professionals without compromising schedules or budgets",
+    "tagline": "Learn on Your Terms, anytime, anywhere",
+    "features": [
+      "Online or in-Classroom Learning",
+      "Access career-focuesd courses",
+      "Smart LMS fro progress Tracking",
+      "Option Upgrade with Expert-led Masterclasses",
+      "No recurring or hidden fees"
+    ],
+    "buttonText": "Download Brochure",
+  
+    "colors": {
+      "badgeText": "#F12711",
+      "badgeBg": "#ffffff",
+      "title": "#ffffff",
+      "desc": "#f3f4f6",
+      "tagline": "#ffffff",
+      "featureBg": "#CC001F",
+      "featureHoverBg": "#000000",
+      "featureIcon": "#FFD700",
+      "buttonBg": "#ffffff",
+      "buttonText": "#CC001F",
+      "buttonHoverBg": "#f3f4f6"
+    },
+  
+    "background": {
+      "image": "grid.png",
+      "gradient": "radial-gradient(200% 100% at 50% 0%, #F5AF19 30%, #CC001F 80%)"
+    }
+    },
+    "online":{
+        "badge": "Why Choose Skill Refill?",
+            "title": "Advanced Professional Certification Program",
+            "description": "Master in-demand skills in just three months with SkillRyt's Advanced Certification Program. This program provides live, mentor-led sessions and hands-on, industry-aligned projects, creating a structured and interactive environment for professionals",
+            "tagline": "Live Expert Learning",
+            "features": [
+              "Online or in-Classroom Learning",
+              "Affordable Pricing",
+              "LMS for Progress Tracking and resourse download",
+              "Subscription upgrade option",
+              "Fixed timing and Structured lessons",
+              "Flexible video course"
+            ],
+            "buttonText": "Download Brochure",
+          
+            "colors": {
+              "badgeText": "#34A853",
+              "badgeBg": "#ffffff",
+              "title": "#ffffff",
+              "desc": "#f3f4f6",
+              "tagline": "#ffffff",
+              "featureBg": "#34A853",
+              "featureHoverBg": "#000000",
+              "featureIcon": "#E60023",
+              "buttonBg": "#ffffff",
+              "buttonText": "#34A853",
+              "buttonHoverBg": "#f3f4f6"
+            },
+          
+            "background": {
+              "image": "grid.png",
+              "gradient": "radial-gradient(200% 100% at 50% 0%, #2C7744 30%, #5A3F37 80%)"
+            }
+            }
+  }
+   
+ 

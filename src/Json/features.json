@@ -1,0 +1,122 @@
+{
+    
+        "intern": [
+          {
+            "icon": { "lib": "hi", "name": "HiOutlineClipboardList" },
+            "color": "#7c3aed",
+            "title": "A Clear 3-month Plan",
+            "description": "Our program provides a clear roadmap to success with live classes, assignments, hands-on projects, and certifications, ensuring you stay on track."
+          },
+          {
+            "icon": { "lib": "hi", "name": "HiOutlineUsers" },
+            "color": "#7c3aed",
+            "title": "Guidance from Experts",
+            "description": "You'll never learn alone. Our mentors and tech experts provide hands-on guidance to make your journey interactive and practical."
+          },
+          {
+            "icon": { "lib": "fa", "name": "FaTools" },
+            "color": "#7c3aed",
+            "title": "Tools You Will Actually Use",
+            "description": "Forget outdated software. You'll learn with the same tools and workflows used by professionals in the industry."
+          },
+          {
+            "icon": { "lib": "md", "name": "MdSchool" },
+            "color": "#7c3aed",
+            "title": "For Students and Professionals",
+            "description": "Whether you're a beginner, looking to upskill, or changing careers, this internship-oriented program is designed for you."
+          },
+          {
+            "icon": { "lib": "io", "name": "IoFolderOpenOutline" },
+            "color": "#7c3aed",
+            "title": "Build Skills with Real-time Live Projects",
+            "description": "You will learn the essentials and apply them to real-time live tasks. You will carry a portfolio packed with real projects to showcase your practical skills."
+          },
+          {
+            "icon": { "lib": "hi", "name": "HiOutlineBadgeCheck" },
+            "color": "#7c3aed",
+            "title": "Coursera Certification",
+            "description": "As part of this program, you will be enrolled in two mandatory Coursera courses aligned with your program, adding gold-standard credentials to your profile."
+          }
+        ],
+      
+    
+        "upskill": [
+          {
+            "icon": { "lib": "hi", "name": "HiUserGroup" },
+            "color": "#CC001F",
+            "title": "Mapped to Real Roles",
+            "description": "Every module is designed to match what recruiters are looking for. You’ll actually use these skills at your workplace."
+          },
+          {
+            "icon": { "lib": "fa", "name": "FaLightbulb" },
+            "color": "#CC001F",
+            "title": "Easy Lesson Plan",
+            "description": "Easily navigate lessons with our organized playlists. This intuitive design helps you focus on learning without wasting time on navigation."
+          },
+          {
+            "icon": { "lib": "hi", "name": "HiUser" },
+            "color": "#CC001F",
+            "title": "Live Classes, Real Experts",
+            "description": "Stop struggling alone. Our interactive, mentor-led sessions let you connect with peers and get expert support in a collaborative learning environment."
+          },
+          {
+            "icon": { "lib": "md", "name": "MdMenuBook" },
+            "color": "#CC001F",
+            "title": "Encourages Active Learning",
+            "description": "Go beyond observation. Actively engage in exercises and projects that prepare you to apply what you've learned in the real world."
+          },
+          {
+            "icon": { "lib": "io", "name": "IoTimeOutline" },
+            "color": "#CC001F",
+            "title": "Flexible Self-paced Learning",
+            "description": "Study when it works for you. Our program gives you the flexibility to learn on your schedule—late nights, lunch breaks, or weekends."
+          },
+          {
+            "icon": { "lib": "hi", "name": "HiBadgeCheck" },
+            "color": "#CC001F",
+            "title": "Certified Skills and Confidence",
+            "description": "Upon completing the course, you'll earn a professional certificate to showcase your skills on your resume and LinkedIn, impressing hiring managers."
+          }
+        ],
+      "online": [
+  {
+    "icon": { "lib": "hi", "name": "HiBriefcase" },
+    "color": "#34A853",
+    "title": "Useful, Employer-Approved Skills",
+    "description": "Get practical skills, not just theory. Our hands-on projects and tools will make your resume stronger and more valuable."
+  },
+  {
+    "icon": { "lib": "hi", "name": "HiCalendar" },
+    "color": "#34A853",
+    "title": "Schedules That Don’t Let You Flake",
+    "description": "Struggle with procrastination? Our fixed 3-month programs provide a clear path and accountability, helping you finish what you start."
+  },
+  {
+    "icon": { "lib": "hi", "name": "HiUser" },
+    "color": "#34A853",
+    "title": "Live Classes, Real Experts",
+    "description": "Stop struggling alone. Our interactive, mentor-led sessions let you connect with peers and get expert support in a collaborative learning environment."
+  },
+  {
+    "icon": { "lib": "hi", "name": "HiAdjustments" },
+    "color": "#34A853",
+    "title": "Tools the Pros Dig",
+    "description": "We give you hands-on experience with the same industry-standard software and tools that professionals use on the job."
+  },
+  {
+    "icon": { "lib": "hi", "name": "HiSwitchHorizontal" },
+    "color": "#34A853",
+    "title": "For Starters & Career Shifters",
+    "description": "Whether you're a student, seasoned pro, or pivoting to tech, our programs are designed to help you level up your skills."
+  },
+  {
+    "icon": { "lib": "hi", "name": "HiBadgeCheck" },
+    "color": "#34A853",
+    "title": "Certificate That Means Something",
+    "description": "Receive a valuable SkillRefill certificate that you can proudly showcase on LinkedIn and to recruiters to get noticed."
+  }
+]
+
+      
+  }
+  
